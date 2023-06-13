@@ -1,6 +1,16 @@
 # Installing Nagios by compiling from source
 To install Nagios by compiling from source, start by updating your CentOS 7 OS with `yum update` command.
 
+Create nagios user and group by using 
+
+`useradd nagios`
+
+`groupadd nagcmd`
+
+`usermod -aG nagcmd nagios`
+
+`usermod -aG nagcmd apache`
+
 Install the necessary packages by running `yum install httpd php gcc glibc glibc-common gd gd-devel make net-snmp openssl-devel xinetd unzip` command.
 
 Next, download and extract the Nagios source code using `curl -L -O https://github.com/NagiosEnterprises/nagioscore/archive/nagios-4.4.9.tar.gz`
@@ -22,6 +32,7 @@ Proceed with the compilation and installation steps:
 `make install-config`
 
 `make install-webconf`
+
  Create a user to login into the nagios dashboard and give it a password using
 
 `htpasswd -c /usr/local/nagios/etc/htpasswd.users nagiosadmin `
