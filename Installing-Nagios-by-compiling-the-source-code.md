@@ -34,5 +34,4 @@ If you have a firewall, open port 80 for web access using `firewall-cmd --add-po
 
 Finally, access the Nagios web interface by opening a web browser and navigating to http://<your-server-IP>/nagios, where <your-server-IP> is the IP address or domain name of your CentOS 7 machine.
 
-Note: The provided instructions assume root access or sudo privileges. Adjust the commands as necessary for your specific environment and configurations.
-
+Note: While installing nagios by compiling the source code you might face some errors make sure to check your _**cgi.cfg**_ in the starting of this file there is path of _**__main_config_file__**_ sometimes there is a path _** minimal.cfg**_ you need to change the path to _**nagios.cfg**_ and it'll work. 
