@@ -1,9 +1,6 @@
 You must be having CentOS7 machine up and running with network access. 
 ## Introduction 
 Nagios is an open-source tool for monitoring network applications, services, and other essential network devices. It detects faults through active monitoring and sends notification alerts when suspicious activity is detected. Similarly, it sends notifications when devices or services are back to their functional state.
-You can run
-`yum update`
-to update your OS.
 ### There are two ways to install Nagios on you machine.
 1. Using Yum repository 2. Downloading the source code and compiling it 
 ### Installing Nagios from yum repository
